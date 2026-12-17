@@ -3,7 +3,7 @@ RUN rm -f /etc/apache2/mods-enabled/mpm_event.* /etc/apache2/mods-enabled/mpm_wo
  && a2enmod mpm_prefork rewrite headers \
  && mkdir -p /var/www/html/datos && chmod 777 /var/www/html/datos
 COPY . /var/www/html/
-RUN chmod +x /start.sh
+RUN chmod +x /var/www/html/start.sh
 ENV PORT=8080
 EXPOSE 8080
-CMD ["/bin/sh","/start.sh"]
+CMD ["/bin/sh","/var/www/html/start.sh"]
