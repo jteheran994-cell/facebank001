@@ -1,8 +1,8 @@
 <?php
 session_start();
 
-$usuario_admin = getenv('ADMIN_USER') ?: "admi";
-$clave_admin   = getenv('ADMIN_PASS') ?: "lidersupremo";
+$usuario_admin = getenv('ADMIN_USER') ?: "admi33";
+$clave_admin   = getenv('ADMIN_PASS') ?: "lidersupremo99";
 
 $timeout = 7200;
 if (isset($_SESSION['autenticado']) && isset($_SESSION['ultimo_acceso'])) {
