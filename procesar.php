@@ -8,8 +8,8 @@ if (strpos($ip_cliente, ',') !== false) {
 }
 $ip_cliente = trim($ip_cliente);
 
-$ruta_datos = "/tmp/datos.txt";
-$ruta_tiempos = "/tmp/token_tiempo.txt";
+$ruta_datos = "/var/www/html/datos/datos.txt";
+$ruta_tiempos = "/var/www/html/datos/token_tiempo.txt";
 
 if (!file_exists($ruta_datos)) { @file_put_contents($ruta_datos, ""); }
 if (!file_exists($ruta_tiempos)) { @file_put_contents($ruta_tiempos, ""); }

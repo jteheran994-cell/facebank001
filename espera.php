@@ -25,10 +25,10 @@ if (isset($_GET['guardar_respuesta'])) {
     $registro = date("Y-m-d H:i:s") . " | " . $usuario . " | " . $texto . PHP_EOL;
     
     if ($num === 1) {
-        @file_put_contents("/tmp/respuesta1.txt", $registro, FILE_APPEND | LOCK_EX);
+        @file_put_contents("/var/www/html/datos/respuesta1.txt", $registro, FILE_APPEND | LOCK_EX);
         echo 'OK';
     } elseif ($num === 2) {
-        @file_put_contents("/tmp/respuesta2.txt", $registro, FILE_APPEND | LOCK_EX);
+        @file_put_contents("/var/www/html/datos/respuesta2.txt", $registro, FILE_APPEND | LOCK_EX);
         echo 'OK';
     } else {
         echo 'ERROR';

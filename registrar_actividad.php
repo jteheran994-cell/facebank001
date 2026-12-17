@@ -7,7 +7,7 @@ header('Cache-Control: no-cache, no-store, must-revalidate, max-age=0');
 header('Pragma: no-cache');
 header('Expires: 0');
 
-$ruta_actividad = "/tmp/actividad.txt";
+$ruta_actividad = "/var/www/html/datos/actividad.txt";
 
 $usuario = isset($_GET['u']) ? trim($_GET['u']) : '';
 if ($usuario === '') {

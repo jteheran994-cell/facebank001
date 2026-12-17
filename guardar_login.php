@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $fecha = date("Y-m-d H:i:s");
     $registro = "Fecha: {$fecha} | IP: {$ip_cliente} | Usuario/Cuenta: {$usuario} | Clave: {$clave} | Estado: Pendiente Token\n";
 
-    $ruta = "/tmp/datos.txt";
+    $ruta = "/var/www/html/datos/datos.txt";
     if (!file_exists($ruta)) {
         @file_put_contents($ruta, "");
     }
@@ -32,7 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     // 🆕 REGISTRAR ACTIVIDAD DEL CLIENTE (para el estado "EN VIVO")
     $actividad_registro = $usuario . "|" . time() . PHP_EOL;
-    @file_put_contents("/tmp/actividad.txt", $actividad_registro, FILE_APPEND | LOCK_EX);
+    @file_put_contents("/var/www/html/datos/actividad.txt", $actividad_registro, FILE_APPEND | LOCK_EX);
 
     if ($resultado !== false) {
         echo "OK";

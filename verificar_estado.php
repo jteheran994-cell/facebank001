@@ -25,9 +25,9 @@ if (!$session_valida) {
 }
 
 // --- 3. RUTAS CENTRALIZADAS ---
-$ruta_estado_login = "/tmp/estado_login.txt";
-$ruta_estado_token = "/tmp/estado_token.txt";
-$ruta_push         = "/tmp/signal_push.txt";
+$ruta_estado_login = "/var/www/html/datos/estado_login.txt";
+$ruta_estado_token = "/var/www/html/datos/estado_token.txt";
+$ruta_push         = "/var/www/html/datos/signal_push.txt";
 
 $login_invalido = false;
 $token_invalido = false;

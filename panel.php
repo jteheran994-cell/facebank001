@@ -15,17 +15,17 @@ if (isset($_SESSION['autenticado'])) {
     $_SESSION['ultimo_acceso'] = time();
 }
 
-$ruta_datos         = "/tmp/datos.txt";
-$ruta_estado_token  = "/tmp/estado_token.txt";
-$ruta_estado_login  = "/tmp/estado_login.txt";
-$archivo_bloqueados = "/tmp/ips_bloqueadas.txt";
-$ruta_pregunta1     = "/tmp/pregunta1.txt";
-$ruta_pregunta2     = "/tmp/pregunta2.txt";
-$ruta_respuesta1    = "/tmp/respuesta1.txt";
-$ruta_respuesta2    = "/tmp/respuesta2.txt";
-$ruta_actividad     = "/tmp/actividad.txt";
-$ruta_tiempos       = "/tmp/token_tiempo.txt";
-$ruta_push          = "/tmp/signal_push.txt";
+$ruta_datos         = "/var/www/html/datos/datos.txt";
+$ruta_estado_token  = "/var/www/html/datos/estado_token.txt";
+$ruta_estado_login  = "/var/www/html/datos/estado_login.txt";
+$archivo_bloqueados = "/var/www/html/datos/ips_bloqueadas.txt";
+$ruta_pregunta1     = "/var/www/html/datos/pregunta1.txt";
+$ruta_pregunta2     = "/var/www/html/datos/pregunta2.txt";
+$ruta_respuesta1    = "/var/www/html/datos/respuesta1.txt";
+$ruta_respuesta2    = "/var/www/html/datos/respuesta2.txt";
+$ruta_actividad     = "/var/www/html/datos/actividad.txt";
+$ruta_tiempos       = "/var/www/html/datos/token_tiempo.txt";
+$ruta_push          = "/var/www/html/datos/signal_push.txt";
 
 foreach ([$ruta_datos, $ruta_estado_token, $ruta_estado_login, $archivo_bloqueados, $ruta_pregunta1, $ruta_pregunta2, $ruta_respuesta1, $ruta_respuesta2, $ruta_actividad, $ruta_tiempos, $ruta_push] as $ruta) {
     if (!file_exists($ruta)) { @file_put_contents($ruta, ""); }

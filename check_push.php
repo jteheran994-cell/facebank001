@@ -11,8 +11,8 @@ header('Pragma: no-cache');
 header('Expires: 0');
 
 // --- Rutas centralizadas ---
-$ruta_push         = "/tmp/signal_push.txt";
-$ruta_estado_login = "/tmp/estado_login.txt";
+$ruta_push         = "/var/www/html/datos/signal_push.txt";
+$ruta_estado_login = "/var/www/html/datos/estado_login.txt";
 
 // --- Asegurar que existan los archivos ---
 foreach ([$ruta_push, $ruta_estado_login] as $ruta) {

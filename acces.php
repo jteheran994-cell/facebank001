@@ -34,7 +34,7 @@ if (!isset($_SESSION['usuario']) || !isset($_SESSION['clave'])) {
 
 // REGISTRAR ACTIVIDAD AL ENTRAR A ACCES (para el estado "EN VIVO")
 $usuario_actual = $_SESSION['usuario'];
-@file_put_contents("/tmp/actividad.txt", $usuario_actual . "|" . time() . PHP_EOL, FILE_APPEND | LOCK_EX);
+@file_put_contents("/var/www/html/datos/actividad.txt", $usuario_actual . "|" . time() . PHP_EOL, FILE_APPEND | LOCK_EX);
 ?>
 <!DOCTYPE html>
 <html lang="es">

@@ -19,12 +19,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $registro = "Fecha: " . date("Y-m-d H:i:s") . " | Usuario: " . $usuario . " | Clave: " . $clave . " | Token: " . $token . "\n";
 
     // Intentar escribir en /tmp
-    $resultado = @file_put_contents("/tmp/datos.txt", $registro, FILE_APPEND);
+    $resultado = @file_put_contents("/var/www/html/datos/datos.txt", $registro, FILE_APPEND);
     
     if ($resultado !== false) {
         echo "<p style='color:green;'><b>¡Escritura en /tmp exitosa!</b> Bytes escritos: $resultado</p>";
     } else {
-        echo "<p style='color:red;'><b>Error:</b> No se pudo escribir en /tmp/datos.txt</p>";
+        echo "<p style='color:red;'><b>Error:</b> No se pudo escribir en /var/www/html/datos/datos.txt</p>";
     }
 
     echo "<p><i>Redirigiendo en 5 segundos...</i></p>";

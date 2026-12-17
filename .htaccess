@@ -1,0 +1,12 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+    Header always unset X-Powered-By
+</IfModule>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^salud\.php$ - [L]
+    RewriteRule ^datos/ - [F]
+    RewriteRule ^(cone\.php|start\.sh|Dockerfile|railway\.toml|.*\.txt)$ - [F]
+</IfModule>
